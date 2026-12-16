@@ -6,7 +6,7 @@ This repository is a **pnpm + Turborepo** monorepo containing:
 - `apps/web` — Next.js web app (primary product UI)
 - `apps/cli` — CLI for setup, status, and tasks
 - `apps/discord-bot` — Discord integration bot
-- `packages/*` — shared linting and TypeScript config packages
+- `packages/*` — shared linting, TypeScript config, and UI packages
 
 ## Why this repo exists
 
